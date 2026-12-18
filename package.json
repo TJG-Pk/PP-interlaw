@@ -1,0 +1,22 @@
+{
+  "name": "interlaw-co",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "InterLaw Co. - internal document archive for PP InterLaw (Cloudflare Pages + D1 + R2)",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "db:local": "wrangler d1 migrations apply interlaw-co --local",
+    "db:remote": "wrangler d1 migrations apply interlaw-co --remote",
+    "dev": "wrangler pages dev --port 8788",
+    "test": "node --test tests/",
+    "deploy": "wrangler pages deploy public --project-name interlaw-co --branch main --commit-dirty=true"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/mitr": "^5.3.1",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438",
+    "wrangler": "^4.0.0"
+  }
+}

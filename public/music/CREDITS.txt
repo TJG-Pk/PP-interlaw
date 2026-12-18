@@ -1,0 +1,13 @@
+Music credits (free to use; kept here and shown in the player as the licences require)
+
+Gymnopedie No. 1, Windswept, Backed Vibes (Clean), Carefree, Easy Lemon
+  Music by Kevin MacLeod (incompetech.com)
+  Licensed under Creative Commons: By Attribution 4.0 License  http://creativecommons.org/licenses/by/4.0/
+  Source: https://incompetech.com/music/royalty-free/music.html
+
+Aria (Goldberg Variations) - "The Open Goldberg Variations", J.S. Bach, performed by Kimiko Ishizaka
+  Released under CC0 1.0 (public domain dedication)  https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://archive.org/details/OpenGoldbergVariations
+
+Files were downloaded unchanged on 2026-12-18.
+To add a song: put the .mp3 in this folder and add a line to playlist.json (only music whose licence allows it - most chart songs do not).

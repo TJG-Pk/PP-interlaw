@@ -1,0 +1,21 @@
+name = "interlaw-co"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+# D1: users, cases, document records, audit log.
+# After `wrangler d1 create interlaw-co`, put the printed database_id here. (Local dev works with the placeholder.)
+[[d1_databases]]
+binding = "DB"
+database_name = "interlaw-co"
+database_id = "619e141f-46aa-4626-be0f-18bdb67dc780"
+migrations_dir = "migrations"
+
+# R2: the document files themselves. Create with `wrangler r2 bucket create interlaw-docs`.
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "interlaw-docs"
+
+# Secrets (never put them in this file):
+#   SESSION_SECRET  random string that signs the login cookie
+#   ADMIN_EMAIL     e-mail of the first administrator (always allowed in)
+# Local development reads them from .dev.vars (see .dev.vars.example).
